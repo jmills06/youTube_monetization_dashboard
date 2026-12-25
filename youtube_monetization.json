@@ -1,20 +1,19 @@
 {
-  "last_updated": "2026-12-24 14:28:58 UTC",
-  "period_start": "2026-11-24",
-  "period_end": "2026-12-23",
-  "total_revenue": 258.62,
-  "cpm": 11.06,
-  "monetized_playbacks": 16240,
-  "ad_impressions": 36676,
-  "total_views": 60737,
-  "rpm": 4.26,
-  "revenue_change": 37.8,
-  "rpm_change": 47.4,
-  "cpm_change": 2.9,
-  "playbacks_change": 8.1,
+  "last_updated": "2026-12-25 14:22:03 UTC",
+  "period_start": "2026-11-25",
+  "period_end": "2026-12-24",
+  "total_revenue": 254.63,
+  "cpm": 11.02,
+  "monetized_playbacks": 15834,
+  "ad_impressions": 36081,
+  "total_views": 59559,
+  "rpm": 4.28,
+  "revenue_change": 29.9,
+  "rpm_change": 47.0,
+  "cpm_change": 2.3,
+  "playbacks_change": 1.0,
   "revenue_chart": {
     "labels": [
-      "Nov 24",
       "Nov 25",
       "Nov 26",
       "Nov 27",
@@ -41,10 +40,10 @@
       "Dec 18",
       "Dec 19",
       "Dec 20",
-      "Dec 21"
+      "Dec 21",
+      "Dec 22"
     ],
     "values": [
-      9.24,
       6.61,
       3.68,
       8.42,
@@ -71,41 +70,42 @@
       37.29,
       17.44,
       9.27,
-      4.56
+      4.56,
+      5.25
     ]
   },
   "ad_type_breakdown": {},
   "top_earning_videos": [
     {
       "title": "Yaesu FT-891 Hacked: Custom Firmware for the 10 Year Old Rig Yaesu Left Behind",
-      "revenue": 144.16,
-      "views": 23770,
+      "revenue": 147.11,
+      "views": 24392,
       "video_id": "YKIxAs_NAbo"
     },
     {
       "title": "2027 Ham Radio Predictions: Will Yaesu Launch a New Radio? Icom, Xiegu and Custom Firmware",
-      "revenue": 13.28,
-      "views": 2257,
+      "revenue": 13.29,
+      "views": 2263,
       "video_id": "810NZu3qTNA"
     },
     {
       "title": "Ham Radio Holiday Gift Guide 2026: Kenwood TH-D75, Yaesu FTX-1, RigExpert MATCH and More",
-      "revenue": 12.28,
-      "views": 2604,
+      "revenue": 12.3,
+      "views": 2606,
       "video_id": "zPF5xul_Tyc"
     },
     {
-      "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-      "revenue": 11.65,
-      "views": 3558,
-      "video_id": "ZDMf0apdTXw"
+      "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
+      "revenue": 8.09,
+      "views": 3161,
+      "video_id": "-YIabHNhRkg"
     },
     {
-      "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
-      "revenue": 9.95,
-      "views": 3905,
-      "video_id": "-YIabHNhRkg"
+      "title": "Xiegu G7250 Deep Dive: Release Firmware Menus and Settings on Day 1",
+      "revenue": 7.78,
+      "views": 1214,
+      "video_id": "JV4nTSKaWgY"
     }
   ],
-  "projected_monthly_revenue": 258.62
+  "projected_monthly_revenue": 254.63
 }
