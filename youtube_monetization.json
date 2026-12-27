@@ -1,20 +1,19 @@
 {
-  "last_updated": "2026-12-26 13:50:41 UTC",
-  "period_start": "2026-11-26",
-  "period_end": "2026-12-25",
-  "total_revenue": 252.5,
-  "cpm": 10.93,
-  "monetized_playbacks": 15688,
-  "ad_impressions": 36021,
-  "total_views": 59653,
-  "rpm": 4.23,
-  "revenue_change": 25.6,
-  "rpm_change": 44.2,
-  "cpm_change": 0.8,
-  "playbacks_change": -2.3,
+  "last_updated": "2026-12-27 14:03:55 UTC",
+  "period_start": "2026-11-27",
+  "period_end": "2026-12-26",
+  "total_revenue": 253.13,
+  "cpm": 10.91,
+  "monetized_playbacks": 15586,
+  "ad_impressions": 35944,
+  "total_views": 59636,
+  "rpm": 4.24,
+  "revenue_change": 24.3,
+  "rpm_change": 44.3,
+  "cpm_change": 0.4,
+  "playbacks_change": -4.2,
   "revenue_chart": {
     "labels": [
-      "Nov 26",
       "Nov 27",
       "Nov 28",
       "Nov 29",
@@ -41,10 +40,10 @@
       "Dec 20",
       "Dec 21",
       "Dec 22",
-      "Dec 23"
+      "Dec 23",
+      "Dec 24"
     ],
     "values": [
-      3.68,
       8.42,
       8.72,
       3.96,
@@ -71,41 +70,42 @@
       9.27,
       4.56,
       5.25,
-      4.47
+      4.47,
+      4.31
     ]
   },
   "ad_type_breakdown": {},
   "top_earning_videos": [
     {
       "title": "Yaesu FT-891 Hacked: Custom Firmware for the 10 Year Old Rig Yaesu Left Behind",
-      "revenue": 149.84,
-      "views": 24973,
+      "revenue": 151.5,
+      "views": 25306,
       "video_id": "YKIxAs_NAbo"
     },
     {
       "title": "2027 Ham Radio Predictions: Will Yaesu Launch a New Radio? Icom, Xiegu and Custom Firmware",
-      "revenue": 13.47,
-      "views": 2276,
+      "revenue": 13.48,
+      "views": 2280,
       "video_id": "810NZu3qTNA"
     },
     {
       "title": "Ham Radio Holiday Gift Guide 2026: Kenwood TH-D75, Yaesu FTX-1, RigExpert MATCH and More",
       "revenue": 12.3,
-      "views": 2612,
+      "views": 2615,
       "video_id": "zPF5xul_Tyc"
     },
     {
       "title": "Xiegu G7250 Deep Dive: Release Firmware Menus and Settings on Day 1",
-      "revenue": 7.83,
-      "views": 1215,
+      "revenue": 7.46,
+      "views": 1181,
       "video_id": "JV4nTSKaWgY"
     },
     {
       "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
-      "revenue": 6.38,
-      "views": 2838,
+      "revenue": 5.67,
+      "views": 2694,
       "video_id": "-YIabHNhRkg"
     }
   ],
-  "projected_monthly_revenue": 252.5
+  "projected_monthly_revenue": 253.13
 }
