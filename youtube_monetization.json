@@ -1,20 +1,19 @@
 {
-  "last_updated": "2026-12-28 17:19:36 UTC",
-  "period_start": "2026-11-28",
-  "period_end": "2026-12-27",
-  "total_revenue": 248.46,
-  "cpm": 10.82,
-  "monetized_playbacks": 15362,
-  "ad_impressions": 35521,
-  "total_views": 58766,
-  "rpm": 4.23,
-  "revenue_change": 17.7,
-  "rpm_change": 42.1,
-  "cpm_change": -1.0,
-  "playbacks_change": -7.6,
+  "last_updated": "2026-12-29 15:29:23 UTC",
+  "period_start": "2026-11-29",
+  "period_end": "2026-12-28",
+  "total_revenue": 243.82,
+  "cpm": 10.73,
+  "monetized_playbacks": 15151,
+  "ad_impressions": 35128,
+  "total_views": 57902,
+  "rpm": 4.21,
+  "revenue_change": 11.8,
+  "rpm_change": 39.9,
+  "cpm_change": -3.0,
+  "playbacks_change": -10.4,
   "revenue_chart": {
     "labels": [
-      "Nov 28",
       "Nov 29",
       "Nov 30",
       "Dec 01",
@@ -41,10 +40,10 @@
       "Dec 22",
       "Dec 23",
       "Dec 24",
-      "Dec 25"
+      "Dec 25",
+      "Dec 26"
     ],
     "values": [
-      8.72,
       3.96,
       3.47,
       2.83,
@@ -71,41 +70,42 @@
       5.25,
       4.47,
       4.31,
-      3.75
+      3.75,
+      4.09
     ]
   },
   "ad_type_breakdown": {},
   "top_earning_videos": [
     {
       "title": "Yaesu FT-891 Hacked: Custom Firmware for the 10 Year Old Rig Yaesu Left Behind",
-      "revenue": 153.9,
-      "views": 25713,
+      "revenue": 156.36,
+      "views": 26043,
       "video_id": "YKIxAs_NAbo"
     },
     {
       "title": "2027 Ham Radio Predictions: Will Yaesu Launch a New Radio? Icom, Xiegu and Custom Firmware",
-      "revenue": 13.52,
-      "views": 2293,
+      "revenue": 13.53,
+      "views": 2301,
       "video_id": "810NZu3qTNA"
     },
     {
-      "title": "Ham Radio Holiday Gift Guide 2026: Kenwood TH-D75, Yaesu FTX-1, RigExpert MATCH and More",
-      "revenue": 7.93,
-      "views": 1907,
-      "video_id": "zPF5xul_Tyc"
-    },
-    {
       "title": "Xiegu G7250 Deep Dive: Release Firmware Menus and Settings on Day 1",
-      "revenue": 7.26,
-      "views": 1157,
+      "revenue": 7.33,
+      "views": 1155,
       "video_id": "JV4nTSKaWgY"
     },
     {
+      "title": "Learning CW in 2026: Two Paths to Morse Code Success",
+      "revenue": 4.79,
+      "views": 966,
+      "video_id": "cGQR0gc20OY"
+    },
+    {
       "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
-      "revenue": 5.05,
-      "views": 2523,
+      "revenue": 4.78,
+      "views": 2417,
       "video_id": "-YIabHNhRkg"
     }
   ],
-  "projected_monthly_revenue": 248.46
+  "projected_monthly_revenue": 243.82
 }
