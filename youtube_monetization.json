@@ -1,20 +1,19 @@
 {
-  "last_updated": "2026-12-30 14:45:45 UTC",
-  "period_start": "2026-11-30",
-  "period_end": "2026-12-29",
-  "total_revenue": 242.89,
-  "cpm": 10.71,
-  "monetized_playbacks": 15080,
-  "ad_impressions": 35082,
-  "total_views": 57905,
+  "last_updated": "2026-12-31 14:57:26 UTC",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-30",
+  "total_revenue": 242.0,
+  "cpm": 10.62,
+  "monetized_playbacks": 15093,
+  "ad_impressions": 35258,
+  "total_views": 57743,
   "rpm": 4.19,
-  "revenue_change": 9.8,
-  "rpm_change": 38.9,
-  "cpm_change": -3.1,
-  "playbacks_change": -12.0,
+  "revenue_change": 8.4,
+  "rpm_change": 38.6,
+  "cpm_change": -4.4,
+  "playbacks_change": -12.3,
   "revenue_chart": {
     "labels": [
-      "Nov 30",
       "Dec 01",
       "Dec 02",
       "Dec 03",
@@ -41,10 +40,10 @@
       "Dec 24",
       "Dec 25",
       "Dec 26",
-      "Dec 27"
+      "Dec 27",
+      "Dec 28"
     ],
     "values": [
-      3.47,
       2.83,
       4.08,
       13.18,
@@ -71,41 +70,42 @@
       4.31,
       3.75,
       4.09,
-      3.03
+      3.03,
+      2.58
     ]
   },
   "ad_type_breakdown": {},
   "top_earning_videos": [
     {
       "title": "Yaesu FT-891 Hacked: Custom Firmware for the 10 Year Old Rig Yaesu Left Behind",
-      "revenue": 157.65,
-      "views": 26373,
+      "revenue": 158.82,
+      "views": 26612,
       "video_id": "YKIxAs_NAbo"
     },
     {
       "title": "2027 Ham Radio Predictions: Will Yaesu Launch a New Radio? Icom, Xiegu and Custom Firmware",
-      "revenue": 13.54,
-      "views": 2311,
+      "revenue": 13.55,
+      "views": 2323,
       "video_id": "810NZu3qTNA"
     },
     {
       "title": "Xiegu G7250 Deep Dive: Release Firmware Menus and Settings on Day 1",
-      "revenue": 7.13,
-      "views": 1134,
+      "revenue": 7.17,
+      "views": 1137,
       "video_id": "JV4nTSKaWgY"
     },
     {
       "title": "Learning CW in 2026: Two Paths to Morse Code Success",
-      "revenue": 4.84,
-      "views": 953,
+      "revenue": 4.93,
+      "views": 947,
       "video_id": "cGQR0gc20OY"
     },
     {
       "title": "HUGE G7250 Firmware Update: FT8 Native on Device  (Plus RTTY, SSTV, and More!)",
-      "revenue": 4.68,
-      "views": 2681,
+      "revenue": 4.82,
+      "views": 2686,
       "video_id": "nyqE_aN9RJI"
     }
   ],
-  "projected_monthly_revenue": 242.89
+  "projected_monthly_revenue": 242.0
 }
